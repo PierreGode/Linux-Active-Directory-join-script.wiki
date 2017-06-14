@@ -26,4 +26,4 @@ script will create ssh login.group.allowed where it puts administrator, domain a
 If script fails at start with error message : Installing pakages failed.. please check connection and dpkg and try again.
 then try to reboot and verify the ethernet has connection and try running the script again or verify dpkg first with sudo apt-get update.
 
-At the end of the script it will print out what it has written to sudores and ssh-allow verify those are correct before restarting.
+At the end of the script it will print out what it has written to sudoers and ssh-allow verify those are correct before restarting.
