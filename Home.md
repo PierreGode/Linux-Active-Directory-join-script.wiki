@@ -14,7 +14,7 @@ On Client:
 7. Script will determine if Ubuntu 14, 16,17 or 18  is the OS and prepare for setup.
 8. Admin will be prompted to enter admin user. type in your admin user without domain Example:Pierreadmin
 9. Admin will be prompted to enter password
-10. Script will ask if you want ssh security ( will block all other local and domian users excpt for allowed group 
+10. Script will ask if you want ssh security ( will block all other local and domian users except for allowed group 
     "DNSserver01" and local administrator
 11. Script will ask for sudo permissions, on yes it will give domaingroup "DNSserver01" and local administrator sudo write.
 10. Script will promt if success and check for errors.
