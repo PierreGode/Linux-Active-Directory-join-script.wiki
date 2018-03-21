@@ -11,7 +11,7 @@ On Client:
 4. for client setup press 1 for server setup press 2
 5. Script will start installing packages and verify success.
 6. Script will search the network for a realm and suggest to use it or promt for it.(If script fail to find your domain you can try to type it in.)
-7. Script will determine if Ubuntu 14, 16,17 or 18, raspeberry, centOS or Debian is the OS and prepare for setup.
+7. Script will determine if Ubuntu 14, 16, 17, 18, raspeberry, centOS or Debian is the OS and prepare for setup.
 8. Admin will be prompted to enter admin user. type in your admin user without domain Example:Pierreadmin
 9. Admin will be prompted to enter password
 10. Script will ask if you want ssh security ( will block all other local and domian users except for allowed group 
