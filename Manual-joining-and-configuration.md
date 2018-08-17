@@ -6,7 +6,7 @@ realm permit user_name
 
 ###  Command	Description
 Realm Commands	 
-#### discover	Run a discovery scan for domains on the network.
+#### discover ##### Run a discovery scan for domains on the network.
 #### join	Add the system to the specified domain.
 #### leave	Remove the system from the specified domain.
 #### list	List all configured domains for the system or all discovered and configured domains.
