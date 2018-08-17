@@ -1,5 +1,5 @@
 Welcome to the Linux-Active-Directory-join-script wiki!
+<a href="https://github.com/PierreGode/Linux-Active-Directory-join-script/wiki/Linux-Active-Directory-join-script-Wiki">link Linux-Active-Directory-join-script wiki</a>
 
-https://github.com/PierreGode/Linux-Active-Directory-join-script/wiki/Linux-Active-Directory-join-script-Wiki
 
 https://github.com/PierreGode/Linux-Active-Directory-join-script/wiki/Active-Directive-for-beginners
