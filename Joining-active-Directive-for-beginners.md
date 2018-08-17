@@ -37,3 +37,9 @@ This role is responsible for managing certificates and other cryptographic compo
 Rights Management Services ( AD RMS ) this role provides persistent data protection by enforcing data access policies. For documents to be protected with AD RMS, the application the document is associated with must be RMS-aware
 ### Domain Services ( AD DS )
 This is the main role in active directory. it stores and manages information about the network resources.
+
+### Summary
+AD is a very complex system and it takes awhile to wrap your head around it. Understanding it takes time and a lot of hands on experience. A lot of the things we do as systems administrators involves AD anyhow, it could be either group policy, permission access management, LDAP authentication, etc. I hope you find this tutorial useful, any question or comment you might have, please use the comments section below.
+
+
+/credits to ittutorials.net
