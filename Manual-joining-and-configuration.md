@@ -44,6 +44,6 @@ $ realm deny -R : Specify the name of the realm to deny users login to.
 $ id user@domain_name
 $ id user : depending of the sssd setup
 
-### Sevice
+### Service
 $ service sssd restart
 
