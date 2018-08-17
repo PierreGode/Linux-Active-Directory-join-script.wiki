@@ -10,7 +10,7 @@ Realm Commands
 <p><strong>Join</strong>	Add the system to the specified domain.</p>
 <p><strong>Leave</strong>	Remove the system from the specified domain.</p>
 <p><strong>List</strong>	List all configured domains for the system or all discovered and configured domains.</p>
-<p><strong>Login</strong> Commands</p>	 
+<p><strong>LoginCommands</strong> </p>	 
 <p><strong>Permit</strong>	Enable access for specified users or for all users within a configured domain to access the local system.</p>
 <p><strong>Deny</strong>	Restrict access for specified users or for all users within a configured domain to access the local system.</p>
 
