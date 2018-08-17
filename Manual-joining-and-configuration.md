@@ -7,12 +7,12 @@ realm permit user_name
 ###  Command	Description
 Realm Commands	 
 <p><strong>Discover</strong> Run a discovery scan for domains on the network.</p>
-<p><strong>Join</strong>	Add the system to the specified domain.
-<p><strong>Leave</strong>	Remove the system from the specified domain.
-<p><strong>List</strong>	List all configured domains for the system or all discovered and configured domains.
-<p><strong>Login</strong> Commands	 
-<p><strong>Permit</strong>	Enable access for specified users or for all users within a configured domain to access the local system.
-<p><strong>Deny</strong>	Restrict access for specified users or for all users within a configured domain to access the local system.
+<p><strong>Join</strong>	Add the system to the specified domain.</p>
+<p><strong>Leave</strong>	Remove the system from the specified domain.</p>
+<p><strong>List</strong>	List all configured domains for the system or all discovered and configured domains.</p>
+<p><strong>Login</strong> Commands</p>	 
+<p><strong>Permit</strong>	Enable access for specified users or for all users within a configured domain to access the local system.</p>
+<p><strong>Deny</strong>	Restrict access for specified users or for all users within a configured domain to access the local system.</p>
 
 
 ### Discover
