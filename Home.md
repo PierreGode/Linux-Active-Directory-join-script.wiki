@@ -1,4 +1,4 @@
-# ### Welcome to the Linux-Active-Directory-join-script wiki!
+## Welcome to the Linux-Active-Directory-join-script wiki!
 
 On AD:
 Prepare with creating a group object in AD matching the hostname of the client or server. Example: DNSserver01
