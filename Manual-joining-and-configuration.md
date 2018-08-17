@@ -4,15 +4,15 @@ example:
 realm join ad.example.com
 realm permit user_name
 
-### Command	Description
+###  Command	Description
 Realm Commands	 
-discover	Run a discovery scan for domains on the network.
-join	Add the system to the specified domain.
-leave	Remove the system from the specified domain.
-list	List all configured domains for the system or all discovered and configured domains.
-Login Commands	 
-permit	Enable access for specified users or for all users within a configured domain to access the local system.
-deny	Restrict access for specified users or for all users within a configured domain to access the local system.
+#### discover	Run a discovery scan for domains on the network.
+#### join	Add the system to the specified domain.
+#### leave	Remove the system from the specified domain.
+#### list	List all configured domains for the system or all discovered and configured domains.
+#### Login Commands	 
+#### permit	Enable access for specified users or for all users within a configured domain to access the local system.
+#### deny	Restrict access for specified users or for all users within a configured domain to access the local system.
 
 
 ### Discover
