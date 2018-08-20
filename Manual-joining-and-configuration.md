@@ -47,3 +47,6 @@ $ id user : depending of the sssd setup
 ### Service
 $ service sssd restart
 
+### SSSD.conf
+
+<a href="https://github.com/PierreGode/AD_config/blob/master/sssd/sssd.conf">SSSD.conf configurations example</a>
