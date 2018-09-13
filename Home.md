@@ -7,3 +7,7 @@ Welcome to the Linux-Active-Directory-join-script wiki!
 
 
 <a href="https://github.com/PierreGode/Linux-Active-Directory-join-script/wiki/Active-Directive-for-beginners">Active-Directive-for-beginners: A general explanation of Active Directive</a>
+
+
+
+<a href="https://github.com/PierreGode/AD_config">Linux file configurations:file examples of sssd nsswitch and more.</a>
