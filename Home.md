@@ -10,4 +10,4 @@ Welcome to the Linux-Active-Directory-join-script wiki!
 
 
 
-<a href="https://github.com/PierreGode/AD_config">Linux file configurations:file examples of sssd nsswitch and more.</a>
+<a href="https://github.com/PierreGode/AD_config">Linux file configurations: file examples of sssd nsswitch and more.</a>
