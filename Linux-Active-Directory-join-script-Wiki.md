@@ -20,10 +20,10 @@ On Client:
 10. Script will promt if success and check for errors.
 11. reboot and then login with AD user Example ADadmin and password.
 
-Folders will be crated for each user that logs in and the format is /home/netbios.domain/user
-user will show as Example: pierre . all / and @ is removed from user and folder.
+Home folders will be crated for each user that logs in and the format is /home/netbios.domain/user
+user will show as Example: pierre (User logon name:) . ( all / and @ is removed from user and folder. )
 
-On yes to ssh allow the script will create ssh login.group.allowed where it puts administrator, domain admins and grupobject (DNSserver01 in example) all other users are not allowed to ssh or login to the client NOTE ALL other users will be banned, even local.
+On yes to ssh allow the script will create ssh login.group.allowed where it puts administrator, domain admins and grupobject (DNSserver01 in this example) all other users are not allowed to ssh or login to the client NOTE ALL other users will be banned, even local.
 
 
 If script fails at start with error message : Installing pakages failed.. please check connection and dpkg and try again.
@@ -31,22 +31,24 @@ then try to reboot and verify the ethernet has connection and try running the sc
 
 At the end of the script it will print out what it has written to sudoers and ssh-allow verify those are correct before restarting.
 
+Note: if you are setting up an AD server, make sure to check you dns configuration if the script fails detecting domain.
 
 
 
 Example output from script for Ubuntu 18:
                                                                                                                                                                                
-   Active directory connection tool                                                                                                                                                   
-       Created by Pierre Goude                                                                                                                                                        
- This script will edit several critical files..                                                                                                                                       
-  DO NOT attempt this without expert knowledge                                                                                                                                        
-                                                                                                                                                                                      
-* 1) Join to AD on Linux (Ubuntu/Rasbian/Kali/Fedora/Debian)                                                                                                                          
-* 2) Check for errors                                                                                                                                                                 
-* 3) Search with ldap                                                                                                                                                                 
-* 4) Reauthenticate                                                                                                                                                                   
-* 5) Update from Likewise to Realmd for Ubuntu 14                                                                                                                                     
-* 6) Leave Domain                                                                                                                                                                     
+   Active directory connection tool
+       Created by Pierre Goude
+ This script will edit several critical files..
+  DO NOT attempt this without expert knowledge
+
+* 1) Join to AD on Linux (Ubuntu/Rasbian/Kali/Fedora/Debian)
+* 2) Check for errors
+* 3) Search with ldap
+* 4) Reauthenticate
+* 5) Leave Domain
+
+Please enter a menu option and enter or ctrl + c to exit.                                                                                                                                                                    
                                                                                                                                                                                       
 Please enter a menu option and enter or enter to exit.                                                                                                                                
 1                                                                                                                                                                                     
@@ -138,8 +140,7 @@ administrator ALL=(ALL) NOPASSWD:ALL
 pam_mkhomedir.so configured                                                                                                                                                           
 50-ubuntu.conf is already configured.. skipping                                                                                                                                       
                                                                                                                                                                                       
-override_homedir = /home/%d/%u                                                                                                                                                        
-override_homedir = /home/%d/%u                                                                                                                                                        
+override_homedir = /home/%d/%u                                                                                                                                                                                                                                    
 [nss]                                                                                                                                                                                 
 filter_groups = root                                                                                                                                                                  
 filter_users = root                                                                                                                                                                   
@@ -150,12 +151,4 @@ entry_cache_timeout = 600
 #cache_credentials = TRUE                                                                                                                                                             
 entry_cache_nowait_percentage = 75                                                                                                                                                    
 Checking sssd config.. OK                                                                                                                                                             
-Realm configured?.. OK                                                                                                                                                                
-Checking sudoers file.. OK                                                                                                                                                            
-Checking sudoers user groups.. OK                                                                                                                                                     
-Checking PAM configuration.. OK                                                                                                                                                       
-Disabled SSH login.group.allowed                                                                                                                                                      
-                                                                                                                                                                                      
-joined to realm-name: DOMAIN.COM                                                                                                                                                     
-                                                                                                                                                                                      
-Please reboot your machine and wait 3 min for Active Directory to sync before login                                                                                                   
+Realm configured?.. OK             
