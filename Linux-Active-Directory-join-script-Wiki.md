@@ -2,7 +2,7 @@
 
 On AD:
 Prepare with creating a group object in AD matching the hostname of the client or server. Example: DNSserver01
-and in the Group DNSserver01 add users or use existing group with users.
+and in the Group DNSserver01 add users to the existing or created group.
 
 On Client: 
 1. Download script using git clone.
