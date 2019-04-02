@@ -15,8 +15,8 @@ On Client:
 8. Admin will be prompted to enter admin user. type in your Active directory admin user without domain Example:Pierreadmin
 9. Admin will be prompted to enter password
 10. Script will ask if you want ssh security ( will block all other local and domian users except for allowed group 
-    "DNSserver01" and local administrator, by disabeling ssh login security, all users in the domain will be able to log in but only groups i sudoers will have sudo.
-11. Script will ask for sudo permissions, on yes it will give domaingroup "DNSserver01" and local administrator sudo write.
+    "DNSserver01" and local account administrator (make sure to have it), by disabeling ssh login security, all users in the domain will be able to log in but only groups i sudoers will have sudo if you accept sudoers later. if not averyone will be able to log in but noone will have sudo.
+11. Script will ask for sudo permissions, on yes it will give domaingroup "DNSserver01" and local administrator sudo access.
 10. Script will promt if success and check for errors.
 11. reboot and then login with AD user Example ADadmin and password.
 
