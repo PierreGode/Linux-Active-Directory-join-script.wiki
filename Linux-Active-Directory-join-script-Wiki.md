@@ -5,7 +5,7 @@ Prepare with creating a group object in AD matching the hostname of the client o
 and in the Group DNSserver01 add users to the existing or created group.
 
 On Client: 
-1. Download script using git clone.
+1. Download script using git clone <--Linux-Active-Directory-join-script repo -->.
 2. cd Linux-Active-Directory-join-script
 3. sudo sh Linux-Active-Directory-join-script
 4. for client setup press 1 for server setup press 2
