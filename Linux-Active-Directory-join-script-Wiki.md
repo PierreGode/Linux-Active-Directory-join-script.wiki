@@ -8,7 +8,7 @@ On Client:
 1. Download script using git clone <--Linux-Active-Directory-join-script repo -->.
 2. cd Linux-Active-Directory-join-script
 3. sudo sh Linux-Active-Directory-join-script
-4. for client setup press 1 for server setup press 2
+4. for joining to active directory press 1 ( script will autodetect OS and realm )
 5. Script will start installing packages and verify success.
 6. Script will search the network for a realm and suggest to use it or promt for it.(If script fail to find your domain you can try to type it in.)
 7. Script will determine if Ubuntu 14, 16, 17, 18, raspbian, ubuntu mate, centOS or Debian is the OS and prepare for setup.
