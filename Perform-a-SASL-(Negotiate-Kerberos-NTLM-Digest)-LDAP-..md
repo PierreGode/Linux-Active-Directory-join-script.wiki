@@ -6,3 +6,7 @@ ldap_uri = ldaps://yourDC.com:636
 ldap_tls_cacert = /usr/share/ca-certificates/root/CA-ROOT-SHA256-current.cer (company CA-certificate)
 
 and reload sssd with sudo service sssd restart.
+
+
+The ADconnection script has this supported, and will ask for domain controller address.
+Before running the script make sure to have root-CA in place /usr/share/ca-certificates/root/CA-ROOT-SHA256-current.cer
