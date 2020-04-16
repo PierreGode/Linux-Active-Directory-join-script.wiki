@@ -7,7 +7,7 @@ and in the Group DNSserver01 add users to the existing or created group.
 On Client: 
 1. Download script using git clone <--Linux-Active-Directory-join-script repo -->.
 2. cd Linux-Active-Directory-join-script
-3. sudo sh Linux-Active-Directory-join-script
+3. sudo sh ADconnection.sh 
 4. for joining to active directory press 1 ( script will autodetect OS and realm )
 5. Script will start installing packages and verify success.
 6. Script will search the network for a realm and suggest to use it or promt for it.(If script fail to find your domain you can try to type it in.)
